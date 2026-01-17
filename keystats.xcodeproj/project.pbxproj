@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E1FF712F2F1BC60E002FB3D1 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = E1FF712E2F1BC60E002FB3D1 /* GRDB */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		E1FF711D2F1BC0EE002FB3D1 /* keystats.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = keystats.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E1FF712F2F1BC60E002FB3D1 /* GRDB in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = keystats;
 			packageProductDependencies = (
+				E1FF712E2F1BC60E002FB3D1 /* GRDB */,
 			);
 			productName = keystats;
 			productReference = E1FF711D2F1BC0EE002FB3D1 /* keystats.app */;
@@ -107,6 +113,9 @@
 			);
 			mainGroup = E1FF71142F1BC0EE002FB3D1;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E1FF712D2F1BC60E002FB3D1 /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E1FF711E2F1BC0EE002FB3D1 /* Products */;
 			projectDirPath = "";
@@ -366,6 +375,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E1FF712D2F1BC60E002FB3D1 /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E1FF712E2F1BC60E002FB3D1 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E1FF712D2F1BC60E002FB3D1 /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E1FF71152F1BC0EE002FB3D1 /* Project object */;
 }
