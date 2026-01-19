@@ -38,9 +38,22 @@
 		E1FF71882F1DD0CA002FB3D1 /* KeyStatsHelper */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = KeyStatsHelper; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E1FF72302F1DDD17002FB3D1 /* Exceptions for "KeyStats" folder in "KeyStats" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E1FF711C2F1BC0EE002FB3D1 /* KeyStats */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E1FF711F2F1BC0EE002FB3D1 /* KeyStats */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E1FF72302F1DDD17002FB3D1 /* Exceptions for "KeyStats" folder in "KeyStats" target */,
+			);
 			path = KeyStats;
 			sourceTree = "<group>";
 		};

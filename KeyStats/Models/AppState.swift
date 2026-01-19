@@ -71,10 +71,19 @@ final class AppState {
     // MARK: - Initialization
 
     init() {
-        // Don't check HID permission on init - it may trigger system dialog
-        // If user has completed onboarding, assume they have permission
-        // Actual permission check happens when entering permission step
-        hasInputMonitoringPermission = hasCompletedOnboarding
+        // If user completed onboarding, verify they still have permission
+        // Permission could be revoked via System Settings
+        if hasCompletedOnboarding {
+            let stillHasPermission = Services.shared.checkHIDPermission()
+            hasInputMonitoringPermission = stillHasPermission
+
+            // If permission was revoked, reset onboarding so user goes through it again
+            if !stillHasPermission {
+                hasCompletedOnboarding = false
+            }
+        } else {
+            hasInputMonitoringPermission = false
+        }
     }
 
     // MARK: - Permission
